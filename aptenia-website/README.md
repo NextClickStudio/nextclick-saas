@@ -40,4 +40,4 @@ In locale basta aprire `index.html` con un doppio clic.
 
 - [x] Seconda foto della home: foto delle fondatrici in bianco e nero (`assets/img/home-about.jpg`).
 - [ ] Casa Selva: sul Drive ci sono altre 11 foto oltre i 10 MB non ancora importate; aggiungerle in `assets/img/progetti/casa-selva/` e in `projects.js`.
-- [ ] P.IVA nel footer, privacy policy, anno dei progetti, verifica telefono `+39 333328627`.
+- [ ] Dati legali: in `privacy.html` compilare [RAGIONE SOCIALE], [SEDE LEGALE], [P.IVA], [NOME HOSTING], [DATA]; nel footer di ogni pagina scommentare la riga `[RAGIONE SOCIALE] — P.IVA [P.IVA]`. Poi, anno dei progetti, verifica telefono `+39 333328627`.
