@@ -38,6 +38,6 @@ In locale basta aprire `index.html` con un doppio clic.
 
 ## Da completare
 
-- [ ] Seconda foto della home: “attendi foto giusta” (ora c'è la foto delle fondatrici, `assets/img/home-about.jpg`).
+- [x] Seconda foto della home: foto delle fondatrici in bianco e nero (`assets/img/home-about.jpg`).
 - [ ] Casa Selva: sul Drive ci sono altre 11 foto oltre i 10 MB non ancora importate; aggiungerle in `assets/img/progetti/casa-selva/` e in `projects.js`.
 - [ ] P.IVA nel footer, privacy policy, anno dei progetti, verifica telefono `+39 333328627`.

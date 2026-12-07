@@ -364,3 +364,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .project__head { display: block; }
 .project__cover img { max-height: 88vh; width: auto; max-width: 100%; margin: 0 auto; }
 .work a:hover .work__img img, .panel:hover img, .panel:focus-visible img { transform: none; }
+
+/* ==========================================================================
+   Modifiche 07.12 — home: tre foto a tutto schermo, da bordo a bordo
+   ========================================================================== */
+.home { padding-bottom: 0; }
+.frame, .frame--hero { padding: 0; }
+.frame + .frame { margin-top: clamp(12px, 1.2vw, 20px); }
+.frame__media { height: 100vh !important; height: 100svh !important; min-height: 520px !important; }
+.frame__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.frame--hero .frame__media { height: calc(100vh - 68px) !important; height: calc(100svh - 68px) !important; }
