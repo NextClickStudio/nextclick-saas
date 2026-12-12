@@ -66,12 +66,12 @@
     const wide = p.cover;
 
     page.innerHTML = `
-      <div class="project__head">
-        <h1 class="project__title">${esc(p.title)}</h1>
-      </div>
       <figure class="project__cover"><img src="${esc(wide.src)}" alt="${esc(wide.alt)}" decoding="async" fetchpriority="high"></figure>
       <div class="project__body">
-        <dl class="project__meta">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+        <div class="project__info">
+          <h1 class="project__name">${esc(p.title)}</h1>
+          <dl class="project__meta">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+        </div>
         <div class="project__text">
           ${p.subtitle ? `<p class="project__sub">${esc(p.subtitle)}</p>` : ''}
           ${(p.text || []).map((t) => `<p>${esc(t)}</p>`).join('')}

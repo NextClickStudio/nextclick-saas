@@ -379,3 +379,29 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .legal { max-width: 720px; }
 .legal h2 { margin: 2.2em 0 0.6em; }
 .legal a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ==========================================================================
+   Modifiche 11.12
+   ========================================================================== */
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Home: solo la prima foto a tutto schermo; le altre due con i bordi e più spazio */
+.frame.frame--boxed { padding-top: clamp(96px, 10vw, 168px); padding-left: var(--pad); padding-right: var(--pad); }
+.frame--boxed .frame__media { height: auto !important; min-height: 0 !important; }
+.frame--boxed .frame__media img { position: static; display: block; width: 100%; height: auto; }
+.home { padding-bottom: clamp(96px, 10vw, 168px); }
+
+/* Progetto: titolo piccolo in maiuscolo sopra la tabella, nello stesso carattere */
+.project { padding-top: clamp(40px, 5vw, 72px); }
+.project__name { font-family: inherit; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 14px; }
+
+/* Foto verticali tutte alla stessa altezza */
+.g-pair { display: flex; justify-content: center; gap: clamp(20px, 3vw, 40px); }
+.g-pair figure, .g-single figure { flex: none; }
+.g-pair img, .g-single img { height: min(78vh, 640px, calc((100vw - 2 * var(--pad) - 40px) / 1.6)); width: auto; max-width: none; }
+.g-single { width: auto; }
+.g-single--left { align-self: flex-start; }
+@media (max-width: 860px) {
+  .g-pair { flex-direction: column; }
+  .g-pair img, .g-single img { width: 100%; height: auto; }
+}
