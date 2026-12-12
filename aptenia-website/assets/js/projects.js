@@ -62,7 +62,7 @@ window.APTENIA_PROJECTS = [
     year: "",
     services: ["Brand & Concept Design", "Product & Interior Design"],
     cover: {
-      src: "assets/img/progetti/casa-selva/01-tavola.jpg",
+      src: "assets/img/progetti/casa-selva/cs-002.jpg",
       alt: "Tavola apparecchiata con complementi in pelle, Casa Selva"
     },
     wide: { src: "assets/img/progetti/casa-selva/cover-wide.jpg", alt: "La tavola di Casa Selva affacciata sul giardino" },
@@ -74,11 +74,20 @@ window.APTENIA_PROJECTS = [
       "Dalla definizione del concept alla progettazione e produzione dei complementi d’arredo, ogni elemento è stato pensato per integrarsi nell’architettura e accompagnare la vita della casa, contribuendo a rendere speciale l’esperienza di chi la abita e di chi vi soggiorna."
     ],
     images: [
-      { src: "assets/img/progetti/casa-selva/06-sala.jpg", alt: "La sala da pranzo di Casa Selva tra le ante in legno, affacciata sul giardino", size: "full" },
-      { src: "assets/img/progetti/casa-selva/03-ciotole.jpg", alt: "Ciotole in metallo su base in pelle blu accanto a un rivestimento in legno", size: "half" },
-      { src: "assets/img/progetti/casa-selva/05-ganci.jpg", alt: "Ganci in metallo con passanti in pelle verde sullo stender", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-001.jpg", alt: "La sala da pranzo di Casa Selva tra le ante in legno, affacciata sul giardino", size: "full" },
+      { src: "assets/img/progetti/casa-selva/cs-027.jpg", alt: "Vaso in pelle blu con cactus accanto alla libreria", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-094.jpg", alt: "Lo stender in metallo e pelle blu nel corridoio in cemento", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-103.jpg", alt: "Lo stender con accappatoio accanto alla piscina interna", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-092.jpg", alt: "Dettaglio della seduta in pelle blu tra i listelli in legno", size: "half" },
       { src: "assets/img/progetti/casa-selva/04-stender.jpg", alt: "Lo stender su misura in metallo e pelle tra pareti in OSB e parquet", size: "full" },
-      { src: "assets/img/progetti/casa-selva/02-vassoio.jpg", alt: "Vassoio e candela rivestiti in pelle verde e tortora", size: "half" }
+      { src: "assets/img/progetti/casa-selva/cs-115.jpg", alt: "Vassoio in pelle tortora e verde con due coppe sul bordo della piscina", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-118.jpg", alt: "Aperitivo a bordo piscina sul vassoio in pelle", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-123.jpg", alt: "Sottopiatto in pelle blu con piatto e posate sul mosaico", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-130.jpg", alt: "Sottopiatto in pelle verde e caraffa in vetro", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-137.jpg", alt: "Candele con basi in pelle blu e nera sul piano in cemento", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-col05.jpg", alt: "Ciotole in metallo su base in pelle blu accanto a un rivestimento in legno", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-056.jpg", alt: "Vassoio e candela rivestiti in pelle verde e tortora", size: "half" },
+      { src: "assets/img/progetti/casa-selva/cs-083.jpg", alt: "Ganci in metallo con passanti in pelle verde sullo stender", size: "half" }
     ]
   }
 ];
